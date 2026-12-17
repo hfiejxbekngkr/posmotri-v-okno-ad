@@ -34,3 +34,7 @@ HTML-разметка, скрипт и часть стилей даны в за�
 ## Макет
 
 [Макет проекта в Figma](https://www.figma.com/design/ApJjZAA3pBv2tCZM9E2ul2/)
+
+## Ссылка на сайт
+
+https://hfiejxbekngkr.github.io/posmotri-v-okno-ad/
